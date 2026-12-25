@@ -9,6 +9,7 @@ ENTRY = (
 
 
 def main() -> None:
+    # The apology lands by proxy; the discovery waits for Sunday dinner.
     try:
         os.makedirs("/output", exist_ok=True)
         path = "/output/entry.txt"
